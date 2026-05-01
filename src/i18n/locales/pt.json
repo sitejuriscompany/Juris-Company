@@ -1,0 +1,268 @@
+{
+  "header": {
+    "home": "Início",
+    "areas": "Áreas de Atuação",
+    "team": "Equipe",
+    "about": "Sobre",
+    "contact": "Contato",
+    "opportunities": "Oportunidades",
+    "scheduleConsultation": "Agende uma Consulta"
+  },
+  "hero": {
+    "title": "Advocacia Colaborativa",
+    "subtitle": "Com Compromisso e Ética",
+    "description": "Assessoria jurídica multidisciplinar com 26 advogados autônomos, oferecendo atendimento humanizado e soluções personalizadas para cada necessidade.",
+    "badge": "ADVOCACIA ESPECIALIZADA EM MACAPÁ",
+    "cta": "Agende uma Consulta",
+    "knowAreas": "Conheça Nossas Áreas"
+  },
+  "aboutUs": {
+    "title": "Sobre",
+    "titleHighlight": "Nós",
+    "subtitle": "Conheça Nossa História",
+    "description": "A Juris Company nasceu da união de profissionais especializados, comprometidos em oferecer soluções jurídicas que vão além do convencional. Nossa missão é transformar desafios legais em oportunidades de crescimento para nossos clientes.",
+    "values": {
+      "excellence": {
+        "title": "Excelência Técnica",
+        "description": "Comprometimento com as mais altas práticas e padrões éticos da advocacia."
+      },
+      "results": {
+        "title": "Compromisso Profissional",
+        "description": "Dedicação e responsabilidade em cada caso que assumimos."
+      },
+      "service": {
+        "title": "Atendimento Personalizado",
+        "description": "Relacionamento próximo e humanizado com cada cliente."
+      },
+      "strategy": {
+        "title": "Visão Colaborativa",
+        "description": "Integração entre profissionais para soluções jurídicas completas."
+      }
+    },
+    "stats": {
+      "experience": "Anos de Experiência",
+      "cases": "Casos Atendidos",
+      "satisfaction": "Satisfação dos Clientes"
+    }
+  },
+  "practiceAreas": {
+    "title": "Áreas de Atuação",
+    "badge": "NOSSAS ESPECIALIDADES",
+    "description": "Atuação jurídica especializada em múltiplas áreas do direito para atender às mais diversas demandas.",
+    "learnMore": "Saiba mais",
+    "viewAll": "Ver todas as áreas de atuação",
+    "loading": "Carregando áreas..."
+  },
+  "team": {
+    "title": "Nossa Equipe",
+    "badge": "PROFISSIONAIS",
+    "description": "Advogados autônomos especializados prontos para atender suas demandas jurídicas.",
+    "loading": "Carregando equipe...",
+    "viewAll": "Conheça Toda a Equipe",
+    "filterByArea": "Filtrar por Área de Atuação",
+    "allAreas": "Todas as Áreas",
+    "viewProfile": "Ver Perfil Completo →",
+    "noResults": "Nenhum profissional encontrado com os filtros selecionados.",
+    "lawyers": "Advogados",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "opportunities": {
+    "title": "Oportunidades de",
+    "titleHighlight": "Investimento",
+    "description": "Oportunidades selecionadas com assessoria jurídica especializada para cada negociação.",
+    "viewAll": "Ver Todas as Oportunidades",
+    "categories": {
+      "properties": {
+        "title": "Imóveis",
+        "description": "Oportunidades em imóveis residenciais e comerciais",
+        "count": "{{count}} anúncios"
+      },
+      "precatorios": {
+        "title": "Precatórios",
+        "description": "Precatórios federais e estaduais disponíveis",
+        "count": "{{count}} anúncios"
+      },
+      "credits": {
+        "title": "Créditos Tributários",
+        "description": "Créditos acumulados para compensação",
+        "count": "{{count}} anúncios"
+      },
+      "others": {
+        "title": "Outros Ativos",
+        "description": "Participações societárias e ativos diversos",
+        "count": "{{count}} anúncios"
+      }
+    }
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Estamos Prontos para Ajudar",
+    "description": "Estamos prontos para discutir suas necessidades jurídicas e apresentar soluções personalizadas.",
+    "talkToUs": "Fale Conosco",
+    "availability": "Nossa equipe está disponível para atendê-lo de segunda a sexta, das 9h às 18h.",
+    "availabilityFull": "Nossa equipe está disponível para atendê-lo e orientá-lo sobre suas questões jurídicas.",
+    "sendMessage": "Envie sua Mensagem",
+    "form": {
+      "name": "Nome Completo",
+      "email": "Email",
+      "phone": "Telefone",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "namePlaceholder": "Seu nome completo",
+      "emailPlaceholder": "seu@email.com",
+      "phonePlaceholder": "(96) 93223-1499",
+      "subjectPlaceholder": "Assunto da sua mensagem",
+      "messagePlaceholder": "Descreva suas necessidades jurídicas...",
+      "submit": "Enviar Mensagem",
+      "required": "Campos obrigatórios",
+      "requiredMessage": "Por favor, preencha todos os campos obrigatórios.",
+      "success": "Mensagem enviada!",
+      "successMessage": "Entraremos em contato em breve."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "hours": "Horário de Atendimento",
+      "hoursText": "Segunda a Sexta: 9h às 18h\nSábado: 9h às 13h\nDomingo: Fechado",
+      "location": "R. Prof. Tostes, 783 - Centro\nMacapá - AP\nCEP 68900-022"
+    }
+  },
+  "aboutPage": {
+    "title": "Sobre Nós",
+    "subtitle": "Compromisso com a ética e a excelência técnica na prestação de serviços jurídicos.",
+    "ourStory": "Nossa História",
+    "storyContent1": "O Juris Company teve sua origem em 2019, a partir da iniciativa de seu CEO, que identificou a necessidade de construir um espaço jurídico com identidade própria, solidez institucional e visão de futuro. A ideia surgiu após experiências profissionais vivenciadas em outros escritórios, ainda no início de sua trajetória, quando, como estagiário, amadureceu o propósito de criar um ambiente que representasse evolução, pertencimento e autonomia profissional.",
+    "storyContent2": "Movido pelo compromisso de contribuir para o fortalecimento da advocacia amapaense, bem como de retribuir o aprendizado e as oportunidades recebidas ao longo de sua carreira, o CEO idealizou um conceito inovador: a reunião de advogados autônomos em um mesmo ambiente, estruturado para promover integração, colaboração e crescimento profissional coletivo.",
+    "storyContent3": "Com a conclusão das obras, em setembro de 2021, o Juris Company foi oficialmente inaugurado, passando a materializar esse modelo diferenciado de atuação, pautado na valorização da advocacia independente, na organização institucional e na excelência técnica. Atualmente, o Juris Company reúne vinte e seis advogados autônomos, atuantes nas mais diversas áreas do Direito, todos compartilhando o compromisso com a ética, a responsabilidade e a excelência na prestação de serviços jurídicos.",
+    "mission": "Missão",
+    "missionText": "Promover integração, colaboração e crescimento profissional coletivo entre advogados autônomos, oferecendo um atendimento qualificado, humano e eficiente aos clientes e a toda a equipe que integra o escritório.",
+    "vision": "Visão",
+    "visionText": "Ser referência na advocacia amapaense, destacando-se pela valorização da advocacia independente, pela organização institucional e pela excelência técnica, construindo um espaço que representa evolução, pertencimento e autonomia profissional.",
+    "ourValues": "Nossos Valores",
+    "values": {
+      "excellence": {
+        "title": "Excelência Técnica",
+        "description": "Compromisso com a mais alta qualidade técnica em todas as nossas entregas."
+      },
+      "ethics": {
+        "title": "Ética e Responsabilidade",
+        "description": "Conduta profissional pautada pelos mais rigorosos padrões éticos."
+      },
+      "client": {
+        "title": "Atendimento Humanizado",
+        "description": "Relacionamento próximo e soluções personalizadas para cada necessidade."
+      },
+      "innovation": {
+        "title": "Colaboração",
+        "description": "Integração e crescimento profissional coletivo entre advogados autônomos."
+      }
+    },
+    "ourNumbers": "Nossa Trajetória em Números",
+    "stats": {
+      "experience": "Anos de Experiência",
+      "clients": "Advogados Autônomos",
+      "cases": "Áreas do Direito",
+      "operations": "Clientes Atendidos"
+    },
+    "differentials": "Nossos Diferenciais",
+    "diffList": {
+      "agility": {
+        "title": "Agilidade",
+        "description": "Respostas rápidas e prazos cumpridos com precisão."
+      },
+      "specialization": {
+        "title": "Especialização",
+        "description": "Equipe qualificada em diversas áreas do direito."
+      },
+      "results": {
+        "title": "Dedicação",
+        "description": "Foco em soluções práticas e efetivas para nossos clientes."
+      },
+      "transparency": {
+        "title": "Transparência",
+        "description": "Comunicação clara e honesta em todas as etapas."
+      }
+    }
+  },
+  "footer": {
+    "description": "Escritório de advocacia colaborativo em Macapá, reunindo profissionais especializados em diversas áreas do Direito.",
+    "navigation": "Navegação",
+    "highlightedAreas": "Áreas de Destaque",
+    "contact": "Contato",
+    "rights": "Todos os direitos reservados.",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "developedBy": "Desenvolvido por",
+    "areas": {
+      "corporate": "Direito Empresarial",
+      "tax": "Direito Tributário",
+      "realEstate": "Direito Imobiliário",
+      "labor": "Direito Trabalhista"
+    }
+  },
+  "areasPage": {
+    "title": "Áreas de Atuação",
+    "subtitle": "Atuação jurídica multidisciplinar para atender às demandas dos nossos clientes com ética e responsabilidade.",
+    "loading": "Carregando áreas de atuação...",
+    "learnMore": "Saiba mais"
+  },
+  "areaDetail": {
+    "backToAreas": "Voltar para Áreas",
+    "keywords": "Palavras-chave",
+    "relatedAreas": "Áreas Relacionadas",
+    "contactUs": "Entre em Contato",
+    "description": "Fale conosco para saber mais sobre como podemos ajudá-lo nesta área.",
+    "loading": "Carregando área...",
+    "notFound": "Área não encontrada"
+  },
+  "opportunitiesPage": {
+    "title": "Oportunidades",
+    "subtitle": "Marketplace Jurídico",
+    "description": "Oportunidades selecionadas com assessoria jurídica especializada.",
+    "properties": "Imóveis",
+    "courtOrders": "Precatórios",
+    "taxCredits": "Créditos Tributários",
+    "otherAssets": "Outros Ativos",
+    "location": "Localização",
+    "entity": "Entidade",
+    "type": "Tipo",
+    "responsibleLawyer": "Advogado Responsável",
+    "publishedOn": "Publicado em",
+    "contactInterest": "Entrar em Contato",
+    "contactWhatsapp": "WhatsApp",
+    "noListings": "Nenhuma oportunidade disponível nesta categoria no momento."
+  },
+  "opportunityDetail": {
+    "backToOpportunities": "Voltar para Oportunidades",
+    "notFound": "Oportunidade não encontrada",
+    "description": "Descrição",
+    "details": "Detalhes Completos",
+    "features": "Características",
+    "viewDetails": "Ver Detalhes"
+  },
+  "lawyerProfile": {
+    "backToTeam": "Voltar para Equipe",
+    "specialties": "Áreas de Atuação",
+    "education": "Formação",
+    "publications": "Publicações",
+    "contact": "Entre em Contato",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "loading": "Carregando perfil...",
+    "notFound": "Advogado não encontrado"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você está procurando não existe ou foi movida.",
+    "backHome": "Voltar ao Início",
+    "contact": "Fale Conosco",
+    "attemptedPath": "Caminho tentado"
+  }
+}

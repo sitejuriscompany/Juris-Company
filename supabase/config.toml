@@ -1,0 +1,7 @@
+project_id = "ywaswanbgbjlbeuovtsc"
+
+[functions.send-contact-email]
+verify_jwt = false
+
+[functions.translate-team-member]
+verify_jwt = false

@@ -1,0 +1,268 @@
+{
+  "header": {
+    "home": "Home",
+    "areas": "Practice Areas",
+    "team": "Team",
+    "about": "About",
+    "contact": "Contact",
+    "opportunities": "Opportunities",
+    "scheduleConsultation": "Schedule a Consultation"
+  },
+  "hero": {
+    "title": "Collaborative Law Practice",
+    "subtitle": "With Commitment and Ethics",
+    "description": "Multidisciplinary legal advisory with 26 independent lawyers, providing humanized service and personalized solutions for each need.",
+    "badge": "SPECIALIZED LAW OFFICE IN MACAPÁ",
+    "cta": "Schedule a Consultation",
+    "knowAreas": "Explore Our Areas"
+  },
+  "aboutUs": {
+    "title": "About",
+    "titleHighlight": "Us",
+    "subtitle": "Learn Our Story",
+    "description": "Juris Company was born from the union of specialized professionals committed to offering legal solutions that go beyond the conventional. Our mission is to transform legal challenges into growth opportunities for our clients.",
+    "values": {
+      "excellence": {
+        "title": "Technical Excellence",
+        "description": "Commitment to the highest practices and ethical standards of law."
+      },
+      "results": {
+        "title": "Professional Commitment",
+        "description": "Dedication and responsibility in every case we take on."
+      },
+      "service": {
+        "title": "Personalized Service",
+        "description": "Close and humanized relationship with each client."
+      },
+      "strategy": {
+        "title": "Collaborative Vision",
+        "description": "Integration among professionals for comprehensive legal solutions."
+      }
+    },
+    "stats": {
+      "experience": "Years of Experience",
+      "cases": "Cases Handled",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "practiceAreas": {
+    "title": "Practice Areas",
+    "badge": "OUR SPECIALTIES",
+    "description": "Specialized legal practice in multiple areas of law to meet diverse demands.",
+    "learnMore": "Learn more",
+    "viewAll": "View all practice areas",
+    "loading": "Loading areas..."
+  },
+  "team": {
+    "title": "Our Team",
+    "badge": "PROFESSIONALS",
+    "description": "Specialized independent lawyers ready to meet your legal demands.",
+    "loading": "Loading team...",
+    "viewAll": "Meet the Entire Team",
+    "filterByArea": "Filter by Practice Area",
+    "allAreas": "All Areas",
+    "viewProfile": "View Full Profile →",
+    "noResults": "No professionals found with the selected filters.",
+    "lawyers": "Lawyers",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "opportunities": {
+    "title": "Investment",
+    "titleHighlight": "Opportunities",
+    "description": "Selected opportunities with specialized legal advisory for each negotiation.",
+    "viewAll": "View All Opportunities",
+    "categories": {
+      "properties": {
+        "title": "Real Estate",
+        "description": "Opportunities in residential and commercial properties",
+        "count": "{{count}} listings"
+      },
+      "precatorios": {
+        "title": "Court Orders",
+        "description": "Federal and state court orders available",
+        "count": "{{count}} listings"
+      },
+      "credits": {
+        "title": "Tax Credits",
+        "description": "Accumulated credits for compensation",
+        "count": "{{count}} listings"
+      },
+      "others": {
+        "title": "Other Assets",
+        "description": "Corporate shares and various assets",
+        "count": "{{count}} listings"
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're Ready to Help",
+    "description": "We're ready to discuss your legal needs and present personalized solutions.",
+    "talkToUs": "Talk to Us",
+    "availability": "Our team is available to assist you Monday through Friday, from 9am to 6pm.",
+    "availabilityFull": "Our team is available to assist you and guide you on your legal matters.",
+    "sendMessage": "Send Your Message",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "subject": "Subject",
+      "message": "Message",
+      "namePlaceholder": "Your full name",
+      "emailPlaceholder": "your@email.com",
+      "phonePlaceholder": "(96) 93223-1499",
+      "subjectPlaceholder": "Subject of your message",
+      "messagePlaceholder": "Describe your legal needs...",
+      "submit": "Send Message",
+      "required": "Required fields",
+      "requiredMessage": "Please fill in all required fields.",
+      "success": "Message sent!",
+      "successMessage": "We will contact you soon."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "hours": "Business Hours",
+      "hoursText": "Monday to Friday: 9am to 6pm\nSaturday: 9am to 1pm\nSunday: Closed",
+      "location": "R. Prof. Tostes, 783 - Centro\nMacapá - AP\nZIP 68900-022"
+    }
+  },
+  "aboutPage": {
+    "title": "About Us",
+    "subtitle": "Commitment to ethics and technical excellence in legal services.",
+    "ourStory": "Our Story",
+    "storyContent1": "Juris Company was founded in 2019, through the initiative of its CEO, who identified the need to build a legal space with its own identity, institutional solidity, and vision for the future. The idea emerged after professional experiences in other law firms, still at the beginning of his career, when, as an intern, he matured the purpose of creating an environment that represented evolution, belonging, and professional autonomy.",
+    "storyContent2": "Driven by the commitment to contribute to strengthening legal practice in Amapá, as well as to give back the learning and opportunities received throughout his career, the CEO envisioned an innovative concept: bringing together independent lawyers in the same environment, structured to promote integration, collaboration, and collective professional growth.",
+    "storyContent3": "With the completion of construction in September 2021, Juris Company was officially inaugurated, materializing this differentiated model of practice, based on valuing independent legal practice, institutional organization, and technical excellence. Currently, Juris Company brings together twenty-six independent lawyers, working in the most diverse areas of Law, all sharing the commitment to ethics, responsibility, and excellence in providing legal services.",
+    "mission": "Mission",
+    "missionText": "To promote integration, collaboration, and collective professional growth among independent lawyers, offering qualified, humane, and efficient service to clients and the entire team that is part of the firm.",
+    "vision": "Vision",
+    "visionText": "To be a reference in legal practice in Amapá, standing out for valuing independent legal practice, institutional organization, and technical excellence, building a space that represents evolution, belonging, and professional autonomy.",
+    "ourValues": "Our Values",
+    "values": {
+      "excellence": {
+        "title": "Technical Excellence",
+        "description": "Commitment to the highest technical quality in all our deliveries."
+      },
+      "ethics": {
+        "title": "Ethics and Responsibility",
+        "description": "Professional conduct guided by the most rigorous ethical standards."
+      },
+      "client": {
+        "title": "Humanized Service",
+        "description": "Close relationship and customized solutions for each need."
+      },
+      "innovation": {
+        "title": "Collaboration",
+        "description": "Integration and collective professional growth among independent lawyers."
+      }
+    },
+    "ourNumbers": "Our Journey in Numbers",
+    "stats": {
+      "experience": "Years of Experience",
+      "clients": "Independent Lawyers",
+      "cases": "Areas of Law",
+      "operations": "Clients Served"
+    },
+    "differentials": "Our Differentials",
+    "diffList": {
+      "agility": {
+        "title": "Agility",
+        "description": "Fast responses and deadlines met with precision."
+      },
+      "specialization": {
+        "title": "Specialization",
+        "description": "Qualified team in various areas of law."
+      },
+      "results": {
+        "title": "Dedication",
+        "description": "Focus on practical and effective solutions for our clients."
+      },
+      "transparency": {
+        "title": "Transparency",
+        "description": "Clear and honest communication at all stages."
+      }
+    }
+  },
+  "footer": {
+    "description": "Collaborative law office in Macapá, bringing together professionals specialized in various areas of Law.",
+    "navigation": "Navigation",
+    "highlightedAreas": "Featured Areas",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "developedBy": "Developed by",
+    "areas": {
+      "corporate": "Corporate Law",
+      "tax": "Tax Law",
+      "realEstate": "Real Estate Law",
+      "labor": "Labor Law"
+    }
+  },
+  "areasPage": {
+    "title": "Practice Areas",
+    "subtitle": "Multidisciplinary legal practice to meet our clients' demands with ethics and responsibility.",
+    "loading": "Loading practice areas...",
+    "learnMore": "Learn more"
+  },
+  "areaDetail": {
+    "backToAreas": "Back to Areas",
+    "keywords": "Keywords",
+    "relatedAreas": "Related Areas",
+    "contactUs": "Contact Us",
+    "description": "Contact us to learn more about how we can help you in this area.",
+    "loading": "Loading area...",
+    "notFound": "Area not found"
+  },
+  "opportunitiesPage": {
+    "title": "Opportunities",
+    "subtitle": "Legal Marketplace",
+    "description": "Selected opportunities with specialized legal advisory.",
+    "properties": "Real Estate",
+    "courtOrders": "Court Orders",
+    "taxCredits": "Tax Credits",
+    "otherAssets": "Other Assets",
+    "location": "Location",
+    "entity": "Entity",
+    "type": "Type",
+    "responsibleLawyer": "Responsible Lawyer",
+    "publishedOn": "Published on",
+    "contactInterest": "Contact for Interest",
+    "contactWhatsapp": "WhatsApp",
+    "noListings": "No opportunities available in this category at the moment."
+  },
+  "opportunityDetail": {
+    "backToOpportunities": "Back to Opportunities",
+    "notFound": "Opportunity not found",
+    "description": "Description",
+    "details": "Full Details",
+    "features": "Features",
+    "viewDetails": "View Details"
+  },
+  "lawyerProfile": {
+    "backToTeam": "Back to Team",
+    "specialties": "Practice Areas",
+    "education": "Education",
+    "publications": "Publications",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "loading": "Loading profile...",
+    "notFound": "Lawyer not found"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home",
+    "contact": "Contact Us",
+    "attemptedPath": "Attempted path"
+  }
+}
